@@ -2,7 +2,7 @@
 
 [![democlasss.jpg](https://s6.gifyu.com/images/democlasss.jpg)](https://gifyu.com/image/lvMl)
 
-_When you create an entitiesyou can give a name or a name and a class this will allow you to select multiple entities of the same class in the scene when using any of the function._
+_When you create an entities you can give a name or a name and a class this will allow you to select multiple entities of the same class in the scene when using any of the function._
 
 _`for exemple let's you could give a class to your the new entities you add to the scene like in the image above by using the following format when giving a name to your entities :_ **"class:name"**
 
