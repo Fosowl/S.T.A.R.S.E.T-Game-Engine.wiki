@@ -18,5 +18,5 @@ _general function use to set and run the engine_
 
 ### set background image
 
-entities_t *starset_set_background(entities_t *list, char *path);
+`entities_t *starset_set_background(entities_t *list, char *path);`
 
