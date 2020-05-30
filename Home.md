@@ -16,9 +16,14 @@
 
 - <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/misc-and-debug-function"><strong>Misc and debug</strong></a>
 
+
 - <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/Optimization"><strong>Optimization</strong></a>
 
 - <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/How-does-it-work-%3F"><strong>How does it work ?</strong></a>
+
+## Support
+
+- <a href="https://discord.gg/tJwAGq" target="_blank"><strong>Discord</strong></a>
 
 
 
