@@ -37,6 +37,8 @@ _This function is use to add a new animation to an entities, use this before add
 `int starset_play_animation(entities_t *entitie, char *e_name
 , char *a_name, int fps);`
 
+**parameter**
+
 `entities_t *entities` : the entities chain list that contain all the entities on the scene.
 
 `char *e_name` : the name of the entities you want to add an animation to.
