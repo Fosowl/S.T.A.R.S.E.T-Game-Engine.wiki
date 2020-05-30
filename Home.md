@@ -8,12 +8,18 @@
 
 - <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/looping-entities---getting-entitie-properties"><strong>Looping entities</strong></a>
 
-- <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/misc-and-debug-function"><strong>Misc and debug</strong></a>
-
 - <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/move---rotate--entities"><strong>Move entities</strong></a>
 
 - <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/sound"><strong>Sound system</strong></a>
 
 - <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/add-and-set-animation"><strong>Add animation</strong></a>
+
+- <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/misc-and-debug-function"><strong>Misc and debug</strong></a>
+
+- <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/Optimization"><strong>Optimization</strong></a>
+
+- <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/How-does-it-work-%3F"><strong>How does it work ?</strong></a>
+
+
 
 
