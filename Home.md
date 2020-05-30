@@ -1,7 +1,19 @@
-Welcome to the S.T.A.R.S.E.T-Game-Engine wiki!
+**Welcome to the S.T.A.R.S.E.T-Game-Engine wiki!**
 
-I should write the docs I know, come back later.
+- <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/Basic-engine-function"><strong>Basic engine function</strong></a>
 
-for now you can refer to the read and the main.c in test-src that is use as an exemple.
+- <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/class-system-:-how-to-select-multiple-entities"><strong>Class system</strong></a>
 
-Feel free to join the discord and ask question !
+- <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/create,-render,-and-destroy-entities"><strong>Create and destroy entities</strong></a>
+
+- <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/looping-entities---getting-entitie-properties"><strong>Looping entities</strong></a>
+
+- <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/misc-and-debug-function"><strong>Misc and debug</strong></a>
+
+- <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/move---rotate--entities"><strong>Move entities</strong></a>
+
+- <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/sound"><strong>Sound system</strong></a>
+
+- <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/add-and-set-animation"><strong>Add animation</strong></a>
+
+
