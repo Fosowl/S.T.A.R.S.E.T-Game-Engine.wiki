@@ -1,4 +1,4 @@
-**Welcome to the S.T.A.R.S.E.T-Game-Engine wiki!**
+# **Welcome to the S.T.A.R.S.E.T-Game-Engine wiki!**
 
 - <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/Basic-engine-function"><strong>Basic engine function</strong></a>
 
@@ -25,7 +25,7 @@
 
 - <a href="https://github.com/Fosowl/RPG-Manhattan-Aftermath-2048"><strong>Manhattan Aftermath 2048</strong></a>
 
-## Support
+### Support
 
 - <a href="https://discord.gg/tJwAGq" target="_blank"><strong>Discord</strong></a>
 
