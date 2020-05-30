@@ -19,6 +19,8 @@ _This function is use to add a new animation to an entities, use this before add
 
 ### add animation key
 
+_this function is use to add a new animation keyframe to an existing animation_
+
 `void starset_add_animation_key(entities_t *entities, char *e_name
 , char *a_name, sfVector2f keyframe);`
 
@@ -33,6 +35,8 @@ _This function is use to add a new animation to an entities, use this before add
 `sfVector2f keyframe` : the position of the new keyframe on the spritesheet.
 
 ### play an animation
+
+_this function is use to play an animation_
 
 `int starset_play_animation(entities_t *entitie, char *e_name
 , char *a_name, int fps);`
