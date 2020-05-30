@@ -1,0 +1,1 @@
+# How to use the function in an efficient way and reduce lag.
