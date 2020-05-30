@@ -1,5 +1,7 @@
 # add and set sound
 
+**note : ** all sound are play in a binaural way as long as they are mono and not stereo, also make sure the player entities is named "player" or it will not work, the sound are them played in the left or right ear depending on the position of the entities around the player.
+
 ### add new sound
 
 _add a new sound to an entitie._
