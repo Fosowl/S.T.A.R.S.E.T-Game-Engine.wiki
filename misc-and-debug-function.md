@@ -1,5 +1,7 @@
 # function for debug + misc function
 
+### debug entities by showing info in in the terminal.
+
 `void starset_debug_log(entities_t *entities, char *name);`
 
 ### reset value after amount of time
