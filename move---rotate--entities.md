@@ -71,10 +71,30 @@ _move an entities by following a constant angle._
 
 ### rotate entities
 
-`float starset_entities_rotate_to(entities_t *entitie, char *name
+_rotate entities toward x,y coordinate._
+
+`float starset_entities_rotate_to(entities_t *entities, char *name
 , sfVector2f target);`
+
+**parameter**
+
+`entities_t *entitie` : chain list of all entities on the scene.
+
+`char *name` : name of the entitie to rotate.
+
+`sfVector2f target`: coordinate of the point we want to rotate to.
 
 ### rotate entities toward another
 
+_rotate entities toward another entities._
+
 `float starset_entitites_rotate_to_other(entities_t *entitie, char *name
 , char *name_other);`
+
+**parameter**
+
+`entities_t *entitie` : chain list of all entities on the scene.
+
+`char *name` : name of the entitie to rotate toward the other.
+
+`char *name_other` : name of the entitie to rotate toward.
