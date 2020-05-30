@@ -21,6 +21,10 @@
 
 - <a href="https://github.com/Fosowl/S.T.A.R.S.E.T-Game-Engine/wiki/How-does-it-work-%3F"><strong>How does it work ?</strong></a>
 
+## Project made using this engine :
+
+- <a href="https://github.com/Fosowl/RPG-Manhattan-Aftermath-2048"><strong>Manhattan Aftermath 2048</strong></a>
+
 ## Support
 
 - <a href="https://discord.gg/tJwAGq" target="_blank"><strong>Discord</strong></a>
